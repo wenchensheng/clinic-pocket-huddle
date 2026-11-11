@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pocket Huddle · Clinic manager app (synthetic demo)</title>
+  <meta name="description" content="Phone app for a primary care clinic manager's 8am huddle: today's no-show risk and actions, yesterday's KPIs vs target, and 12-week trends. Synthetic data portfolio project by Chensheng Wen.">
+  <meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1416" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <!-- iOS home-screen app -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Huddle">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="title-row">
+        <div class="brand">
+          <img src="icons/icon-192.png" alt="" width="34" height="34">
+          <div>
+            <h1 id="clinicName">Pocket Huddle</h1>
+            <p class="sub" id="clinicSub">Loading…</p>
+          </div>
+        </div>
+      </div>
+      <div class="date-row">
+        <span class="date-label">Demo date</span>
+        <div class="date-ctl" role="group" aria-label="Demo date">
+          <button class="icon-btn" id="prevDay" aria-label="Previous day">‹</button>
+          <input type="date" id="demoDate" aria-label="Demo date">
+          <button class="icon-btn" id="nextDay" aria-label="Next day">›</button>
+        </div>
+      </div>
+      <nav class="clinic-chips" id="clinicChips" aria-label="Clinic"></nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="screen" id="screen-today" data-tab="today"></section>
+      <section class="screen" id="screen-yesterday" data-tab="yesterday" hidden></section>
+      <section class="screen" id="screen-trends" data-tab="trends" hidden></section>
+      <section class="screen" id="screen-about" data-tab="about" hidden></section>
+      <p class="synthetic-note">Synthetic demo data · no real patients</p>
+    </main>
+
+    <nav class="tabbar" aria-label="Screens">
+      <button class="tab" data-tab="today" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6" class="fill"/></svg>
+        <span>Today</span>
+      </button>
+      <button class="tab" data-tab="yesterday">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="7" height="7" rx="2"/><rect x="13.5" y="4" width="7" height="7" rx="2"/><rect x="3.5" y="14" width="7" height="7" rx="2"/><rect x="13.5" y="14" width="7" height="7" rx="2"/></svg>
+        <span>Yesterday</span>
+      </button>
+      <button class="tab" data-tab="trends">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19.5h17"/><path d="M4.5 15l4.5-4.5 3.5 3 7-7"/><path d="M15 6.5h4.5V11"/></svg>
+        <span>Trends</span>
+      </button>
+      <button class="tab" data-tab="about">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="1.1" class="fill"/></svg>
+        <span>About</span>
+      </button>
+    </nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

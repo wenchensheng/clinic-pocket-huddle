@@ -1,0 +1,355 @@
+{
+ "synthetic": true,
+ "data_end": "2025-12-31",
+ "demo_dates": [
+  "2025-10-01",
+  "2025-10-02",
+  "2025-10-03",
+  "2025-10-06",
+  "2025-10-07",
+  "2025-10-08",
+  "2025-10-09",
+  "2025-10-10",
+  "2025-10-13",
+  "2025-10-14",
+  "2025-10-15",
+  "2025-10-16",
+  "2025-10-17",
+  "2025-10-20",
+  "2025-10-21",
+  "2025-10-22",
+  "2025-10-23",
+  "2025-10-24",
+  "2025-10-27",
+  "2025-10-28",
+  "2025-10-29",
+  "2025-10-30",
+  "2025-10-31",
+  "2025-11-03",
+  "2025-11-04",
+  "2025-11-05",
+  "2025-11-06",
+  "2025-11-07",
+  "2025-11-10",
+  "2025-11-11",
+  "2025-11-12",
+  "2025-11-13",
+  "2025-11-14",
+  "2025-11-17",
+  "2025-11-18",
+  "2025-11-19",
+  "2025-11-20",
+  "2025-11-21",
+  "2025-11-24",
+  "2025-11-25",
+  "2025-11-26",
+  "2025-11-27",
+  "2025-11-28",
+  "2025-12-01",
+  "2025-12-02",
+  "2025-12-03",
+  "2025-12-04",
+  "2025-12-05",
+  "2025-12-08",
+  "2025-12-09",
+  "2025-12-10",
+  "2025-12-11",
+  "2025-12-12",
+  "2025-12-15",
+  "2025-12-16",
+  "2025-12-17",
+  "2025-12-18",
+  "2025-12-19",
+  "2025-12-22",
+  "2025-12-23",
+  "2025-12-24",
+  "2025-12-25",
+  "2025-12-26",
+  "2025-12-29",
+  "2025-12-30",
+  "2025-12-31"
+ ],
+ "default_date": "2025-12-31",
+ "clinics": [
+  {
+   "clinic_id": "C01",
+   "clinic_name": "Harborside Family Medicine",
+   "short_name": "Harborside",
+   "setting": "Urban"
+  },
+  {
+   "clinic_id": "C02",
+   "clinic_name": "Maple Grove Primary Care",
+   "short_name": "Maple Grove",
+   "setting": "Suburban"
+  },
+  {
+   "clinic_id": "C03",
+   "clinic_name": "Eastbrook Internal Medicine",
+   "short_name": "Eastbrook",
+   "setting": "Urban"
+  },
+  {
+   "clinic_id": "C04",
+   "clinic_name": "Pine Hollow Community Health",
+   "short_name": "Pine Hollow",
+   "setting": "Rural"
+  },
+  {
+   "clinic_id": "C05",
+   "clinic_name": "Riverbend Primary Care",
+   "short_name": "Riverbend",
+   "setting": "Suburban"
+  },
+  {
+   "clinic_id": "C06",
+   "clinic_name": "Cedar Ridge Family Health",
+   "short_name": "Cedar Ridge",
+   "setting": "Rural"
+  }
+ ],
+ "providers": [
+  {
+   "provider_id": "P01",
+   "clinic_id": "C01",
+   "provider_name": "Dr. A. Lindqvist",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P02",
+   "clinic_id": "C01",
+   "provider_name": "Dr. M. Okafor",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P03",
+   "clinic_id": "C01",
+   "provider_name": "J. Reyes, NP",
+   "role": "NP"
+  },
+  {
+   "provider_id": "P04",
+   "clinic_id": "C02",
+   "provider_name": "Dr. S. Haddad",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P05",
+   "clinic_id": "C02",
+   "provider_name": "Dr. T. Nguyen",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P06",
+   "clinic_id": "C02",
+   "provider_name": "K. Brennan, NP",
+   "role": "NP"
+  },
+  {
+   "provider_id": "P07",
+   "clinic_id": "C03",
+   "provider_name": "Dr. R. Castellano",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P08",
+   "clinic_id": "C03",
+   "provider_name": "Dr. P. Iyer",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P09",
+   "clinic_id": "C03",
+   "provider_name": "L. Moreau, NP",
+   "role": "NP"
+  },
+  {
+   "provider_id": "P10",
+   "clinic_id": "C04",
+   "provider_name": "Dr. E. Whitfield",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P11",
+   "clinic_id": "C04",
+   "provider_name": "Dr. H. Kowalski",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P12",
+   "clinic_id": "C04",
+   "provider_name": "D. Amari, NP",
+   "role": "NP"
+  },
+  {
+   "provider_id": "P13",
+   "clinic_id": "C05",
+   "provider_name": "Dr. C. Delacroix",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P14",
+   "clinic_id": "C05",
+   "provider_name": "Dr. N. Petrov",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P15",
+   "clinic_id": "C05",
+   "provider_name": "G. Oyelaran, NP",
+   "role": "NP"
+  },
+  {
+   "provider_id": "P16",
+   "clinic_id": "C06",
+   "provider_name": "Dr. F. Sandoval",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P17",
+   "clinic_id": "C06",
+   "provider_name": "Dr. B. Halvorsen",
+   "role": "MD"
+  },
+  {
+   "provider_id": "P18",
+   "clinic_id": "C06",
+   "provider_name": "W. Achebe, NP",
+   "role": "NP"
+  }
+ ],
+ "targets": {
+  "completed": {
+   "label": "Completed visits",
+   "dir": "up",
+   "fmt": "int"
+  },
+  "no_show_rate": {
+   "label": "No-show rate",
+   "dir": "down",
+   "fmt": "pct",
+   "target": 0.12
+  },
+  "video_fallback_rate": {
+   "label": "Video \u2192 audio fallback",
+   "dir": "down",
+   "fmt": "pct",
+   "target": 0.1
+  },
+  "provider_utilization": {
+   "label": "Provider utilization",
+   "dir": "up",
+   "fmt": "pct",
+   "target": 0.78
+  },
+  "days_to_next_avail": {
+   "label": "Days to next available",
+   "dir": "down",
+   "fmt": "days",
+   "target": 14.0
+  }
+ },
+ "action_text": {
+  "double_book": "Double-book this slot",
+  "offer_video": "Call: offer a video visit",
+  "reminder_call": "Reminder call today",
+  "text_reminder": "Send text reminder",
+  "none": "No action"
+ },
+ "model": {
+  "auc_holdout": 0.6859,
+  "auc_lead_time_only": 0.6329,
+  "brier_holdout": 0.1063,
+  "brier_baseline_holdout": 0.1125,
+  "base_rate_holdout": 0.1292,
+  "mean_predicted_holdout": 0.1322,
+  "tier_cutoffs": {
+   "high": 0.2441,
+   "medium": 0.1503
+  },
+  "tiers_holdout": [
+   {
+    "risk_tier": "high",
+    "appointments": 2460,
+    "mean_predicted": 0.3426,
+    "observed_no_show_rate": 0.3012,
+    "share_of_appointments": 0.1021,
+    "share_of_no_shows": 0.2382
+   },
+   {
+    "risk_tier": "medium",
+    "appointments": 4700,
+    "mean_predicted": 0.188,
+    "observed_no_show_rate": 0.1921,
+    "share_of_appointments": 0.1951,
+    "share_of_no_shows": 0.2903
+   },
+   {
+    "risk_tier": "low",
+    "appointments": 16928,
+    "mean_predicted": 0.0862,
+    "observed_no_show_rate": 0.0867,
+    "share_of_appointments": 0.7028,
+    "share_of_no_shows": 0.4716
+   }
+  ],
+  "high_tier_lift": 2.33,
+  "holdout_period": [
+   "2025-07-01",
+   "2025-12-31"
+  ],
+  "n_holdout": 24088,
+  "top_factors": [
+   {
+    "feature": "modality_audio",
+    "label": "Modality: audio-only (vs in-person)",
+    "coef": -0.8127,
+    "odds_ratio": 0.444
+   },
+   {
+    "feature": "prior_no_shows",
+    "label": "Prior no-shows in last 365 days (per no-show, capped at 3)",
+    "coef": 0.5416,
+    "odds_ratio": 1.719
+   },
+   {
+    "feature": "modality_video",
+    "label": "Modality: video (vs in-person)",
+    "coef": -0.5034,
+    "odds_ratio": 0.604
+   },
+   {
+    "feature": "clinic_id_C05",
+    "label": "Clinic: C05 Riverbend (vs C01 Harborside)",
+    "coef": 0.3129,
+    "odds_ratio": 1.367
+   },
+   {
+    "feature": "payer_Medicaid",
+    "label": "Payer: Medicaid (vs Commercial)",
+    "coef": 0.3064,
+    "odds_ratio": 1.358
+   },
+   {
+    "feature": "payer_Self-pay",
+    "label": "Payer: Self-pay (vs Commercial)",
+    "coef": 0.2784,
+    "odds_ratio": 1.321
+   },
+   {
+    "feature": "age_band_18-44",
+    "label": "Age band: 18-44 (vs 45-64)",
+    "coef": 0.2616,
+    "odds_ratio": 1.299
+   },
+   {
+    "feature": "rurality_Rural",
+    "label": "Patient rurality: Rural (vs Urban)",
+    "coef": 0.215,
+    "odds_ratio": 1.24
+   }
+  ]
+ },
+ "companion_url": "https://wenchensheng.github.io/hybrid-clinic-kpi-dashboard/",
+ "repo_url": "https://github.com/wenchensheng/clinic-pocket-huddle"
+}

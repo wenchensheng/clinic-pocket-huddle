@@ -1,0 +1,245 @@
+{
+  "n_train": 59833,
+  "n_holdout": 24088,
+  "train_period": [
+    "2024-04-01",
+    "2025-06-30"
+  ],
+  "holdout_period": [
+    "2025-07-01",
+    "2025-12-31"
+  ],
+  "base_rate_train": 0.1338,
+  "base_rate_holdout": 0.1292,
+  "auc_holdout": 0.6859,
+  "auc_train": 0.6937,
+  "brier_holdout": 0.1063,
+  "brier_baseline_holdout": 0.1125,
+  "log_loss_holdout": 0.3594,
+  "mean_predicted_holdout": 0.1322,
+  "auc_lead_time_only": 0.6329,
+  "auc_prior_no_shows_only": 0.5771,
+  "auc_modality_only": 0.5821,
+  "tier_cutoffs": {
+    "high": 0.2441,
+    "medium": 0.1503
+  },
+  "tiers_holdout": [
+    {
+      "risk_tier": "high",
+      "appointments": 2460,
+      "mean_predicted": 0.3426,
+      "observed_no_show_rate": 0.3012,
+      "share_of_appointments": 0.1021,
+      "share_of_no_shows": 0.2382
+    },
+    {
+      "risk_tier": "medium",
+      "appointments": 4700,
+      "mean_predicted": 0.188,
+      "observed_no_show_rate": 0.1921,
+      "share_of_appointments": 0.1951,
+      "share_of_no_shows": 0.2903
+    },
+    {
+      "risk_tier": "low",
+      "appointments": 16928,
+      "mean_predicted": 0.0862,
+      "observed_no_show_rate": 0.0867,
+      "share_of_appointments": 0.7028,
+      "share_of_no_shows": 0.4716
+    }
+  ],
+  "high_tier_lift": 2.33,
+  "calibration_holdout": [
+    {
+      "bin": 1,
+      "n": 2409,
+      "mean_predicted": 0.0378,
+      "observed": 0.0394
+    },
+    {
+      "bin": 2,
+      "n": 2409,
+      "mean_predicted": 0.0558,
+      "observed": 0.0573
+    },
+    {
+      "bin": 3,
+      "n": 2409,
+      "mean_predicted": 0.0704,
+      "observed": 0.0677
+    },
+    {
+      "bin": 4,
+      "n": 2408,
+      "mean_predicted": 0.0845,
+      "observed": 0.0922
+    },
+    {
+      "bin": 5,
+      "n": 2410,
+      "mean_predicted": 0.0996,
+      "observed": 0.0929
+    },
+    {
+      "bin": 6,
+      "n": 2408,
+      "mean_predicted": 0.1162,
+      "observed": 0.1279
+    },
+    {
+      "bin": 7,
+      "n": 2408,
+      "mean_predicted": 0.1371,
+      "observed": 0.1292
+    },
+    {
+      "bin": 8,
+      "n": 2409,
+      "mean_predicted": 0.1652,
+      "observed": 0.1665
+    },
+    {
+      "bin": 9,
+      "n": 2409,
+      "mean_predicted": 0.2111,
+      "observed": 0.2159
+    },
+    {
+      "bin": 10,
+      "n": 2409,
+      "mean_predicted": 0.3447,
+      "observed": 0.3026
+    }
+  ],
+  "odds_ratios": [
+    {
+      "feature": "modality_audio",
+      "label": "Modality: audio-only (vs in-person)",
+      "coef": -0.8127,
+      "odds_ratio": 0.444
+    },
+    {
+      "feature": "prior_no_shows",
+      "label": "Prior no-shows in last 365 days (per no-show, capped at 3)",
+      "coef": 0.5416,
+      "odds_ratio": 1.719
+    },
+    {
+      "feature": "modality_video",
+      "label": "Modality: video (vs in-person)",
+      "coef": -0.5034,
+      "odds_ratio": 0.604
+    },
+    {
+      "feature": "clinic_id_C05",
+      "label": "Clinic: C05 Riverbend (vs C01 Harborside)",
+      "coef": 0.3129,
+      "odds_ratio": 1.367
+    },
+    {
+      "feature": "payer_Medicaid",
+      "label": "Payer: Medicaid (vs Commercial)",
+      "coef": 0.3064,
+      "odds_ratio": 1.358
+    },
+    {
+      "feature": "payer_Self-pay",
+      "label": "Payer: Self-pay (vs Commercial)",
+      "coef": 0.2784,
+      "odds_ratio": 1.321
+    },
+    {
+      "feature": "age_band_18-44",
+      "label": "Age band: 18-44 (vs 45-64)",
+      "coef": 0.2616,
+      "odds_ratio": 1.299
+    },
+    {
+      "feature": "rurality_Rural",
+      "label": "Patient rurality: Rural (vs Urban)",
+      "coef": 0.215,
+      "odds_ratio": 1.24
+    },
+    {
+      "feature": "lead_weeks",
+      "label": "Booking lead time (per week, capped at 8)",
+      "coef": 0.2118,
+      "odds_ratio": 1.236
+    },
+    {
+      "feature": "visit_type_new_patient",
+      "label": "Visit type: new patient (vs chronic follow-up)",
+      "coef": 0.1612,
+      "odds_ratio": 1.175
+    },
+    {
+      "feature": "age_band_0-17",
+      "label": "Age band: 0-17 (vs 45-64)",
+      "coef": 0.0792,
+      "odds_ratio": 1.082
+    },
+    {
+      "feature": "prior_visits",
+      "label": "Prior scheduled visits in last 365 days (per visit, capped at 12)",
+      "coef": -0.0762,
+      "odds_ratio": 0.927
+    },
+    {
+      "feature": "age_band_65-74",
+      "label": "Age band: 65-74 (vs 45-64)",
+      "coef": 0.0756,
+      "odds_ratio": 1.079
+    },
+    {
+      "feature": "age_band_75+",
+      "label": "Age band: 75+ (vs 45-64)",
+      "coef": -0.0639,
+      "odds_ratio": 0.938
+    },
+    {
+      "feature": "visit_type_preventive",
+      "label": "Visit type: preventive (vs chronic follow-up)",
+      "coef": 0.0623,
+      "odds_ratio": 1.064
+    },
+    {
+      "feature": "clinic_id_C06",
+      "label": "Clinic: C06 Cedar Ridge (vs C01 Harborside)",
+      "coef": -0.0354,
+      "odds_ratio": 0.965
+    },
+    {
+      "feature": "clinic_id_C03",
+      "label": "Clinic: C03 Eastbrook (vs C01 Harborside)",
+      "coef": -0.0332,
+      "odds_ratio": 0.967
+    },
+    {
+      "feature": "payer_Medicare",
+      "label": "Payer: Medicare (vs Commercial)",
+      "coef": -0.031,
+      "odds_ratio": 0.969
+    },
+    {
+      "feature": "visit_type_acute",
+      "label": "Visit type: acute (vs chronic follow-up)",
+      "coef": 0.0276,
+      "odds_ratio": 1.028
+    },
+    {
+      "feature": "clinic_id_C04",
+      "label": "Clinic: C04 Pine Hollow (vs C01 Harborside)",
+      "coef": -0.0241,
+      "odds_ratio": 0.976
+    },
+    {
+      "feature": "clinic_id_C02",
+      "label": "Clinic: C02 Maple Grove (vs C01 Harborside)",
+      "coef": 0.0123,
+      "odds_ratio": 1.012
+    }
+  ],
+  "intercept": -2.4848
+}

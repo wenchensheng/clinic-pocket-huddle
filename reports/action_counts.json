@@ -1,0 +1,13 @@
+{
+  "demo_window": [
+    "2025-10-01",
+    "2025-12-31"
+  ],
+  "actions": {
+    "double_book": 94,
+    "none": 8336,
+    "offer_video": 437,
+    "reminder_call": 653,
+    "text_reminder": 2347
+  }
+}

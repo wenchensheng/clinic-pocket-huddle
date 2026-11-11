@@ -1,0 +1,38 @@
+{
+  "manifest": {
+    "name": "Pocket Huddle: clinic manager app",
+    "short_name": "Huddle",
+    "start_url": "./?source=homescreen",
+    "scope": "./",
+    "display": "standalone",
+    "theme_color": "#0f766e"
+  },
+  "ios_meta": {
+    "capable": "yes",
+    "title": "Huddle",
+    "touchIcon": true,
+    "themeColor": true,
+    "viewportFitCover": true
+  },
+  "service_worker": {
+    "scope": "/clinic-pocket-huddle/",
+    "active": true,
+    "controlling": true
+  },
+  "rendered_counts": {
+    "today": 8,
+    "yesterday": 5,
+    "trends": 6,
+    "about": 2
+  },
+  "interactions": {
+    "chip_switch": "C01",
+    "prev_day": "2025-12-30",
+    "after_swipe": "Maple Grove Primary Care",
+    "url": "/?clinic=C02&date=2025-12-30#today"
+  },
+  "offline_reload": {
+    "ok": true,
+    "clinic": "Pine Hollow Community Health"
+  }
+}
