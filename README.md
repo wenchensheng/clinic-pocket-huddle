@@ -4,6 +4,15 @@
 
 **[▶ Open the live app](https://wenchensheng.github.io/clinic-pocket-huddle/)** (works best on a phone) · [Model notebook](notebooks/model_evaluation.ipynb) · [Model card](reports/model_card.md) · [KPI SQL](sql/) · Companion project: [Hybrid Clinic KPI Dashboard](https://github.com/wenchensheng/hybrid-clinic-kpi-dashboard)
 
+## Results at a glance
+
+- **No-show model:** ROC AUC **0.686** on a time-based holdout of 24,088 appointments (Jul–Dec 2025); calibration 13.2% predicted vs 12.9% observed, Brier 0.1063
+- **Triage value:** contacting only the high + medium risk tiers — about 30% of appointments — reaches **53% of all no-shows**
+- **Strongest signals:** each prior no-show multiplies the odds **1.72×**; a video visit cuts them to **0.60×** vs in-person
+- **Operational finding:** one clinic (Riverbend) trails its peers on every huddle KPI — no-shows 19.3% vs 10.8–12.9%, utilization 65.5% vs 77–79%
+
+Full detail in [Model results](#model-results-holdout-jul-to-dec-2025-24088-scheduled-appointments) below. All data is synthetic (see the note under the screenshot).
+
 ![Pocket Huddle on a phone: Today, Yesterday, Trends and About screens](images/phone_screens.png)
 
 > **All data in this repo is synthetic.** A seeded generator ([`src/generate.py`](src/generate.py)) creates six fictional clinics, 18 fictional providers and 15,000 made-up patients. Patients have only an ID, age band, payer and rural/urban flag: no names, birth dates, record numbers or contact details. Nothing here comes from a real patient, provider or organization.
