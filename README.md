@@ -1,5 +1,7 @@
 # Pocket Huddle: a phone app for the clinic manager's 8am huddle
 
+[![CI](https://github.com/wenchensheng/clinic-pocket-huddle/actions/workflows/ci.yml/badge.svg)](https://github.com/wenchensheng/clinic-pocket-huddle/actions/workflows/ci.yml)
+
 **A mobile-first web app (installable PWA) that tells a primary care clinic manager who is likely to miss today, what to do about it, whether yesterday hit target, and where the last 12 weeks are heading. Built with SQL, Python and scikit-learn on fully synthetic data.**
 
 **[▶ Open the live app](https://wenchensheng.github.io/clinic-pocket-huddle/)** (works best on a phone) · [Model notebook](notebooks/model_evaluation.ipynb) · [Model card](reports/model_card.md) · [KPI SQL](sql/) · Companion project: [Hybrid Clinic KPI Dashboard](https://github.com/wenchensheng/hybrid-clinic-kpi-dashboard)
@@ -126,12 +128,15 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 
 python run_all.py              # generate -> SQLite -> model -> app JSON -> executed notebook (about 15 s)
+ruff check src tests scripts run_all.py
 pytest -q                      # 8 tests: determinism, de-identification, no leakage, model quality, action rules, app data, PWA paths
 python -m http.server -d docs 8000   # then open http://localhost:8000
 
 # optional: phone-sized headless check + screenshots (needs Chromium: `python -m playwright install chromium`)
 python scripts/verify_app.py   # or: --chrome /path/to/chrome
 ```
+
+GitHub Actions runs `ruff` and `pytest` on Python 3.10–3.13 for every push and pull request. The committed notebook was executed with Python 3.13.
 
 `scripts/verify_app.py` serves `docs/` under `/clinic-pocket-huddle/` as GitHub Pages does. It opens the app at **iPhone size (390×844, 3× scale, touch)**, fails on any JavaScript error, taps through every tab, swipes between clinics, checks the manifest, icons, iOS meta tags and service worker, then **reloads with the network off** to prove offline mode works. Results go to `reports/app_verification.json`.
 

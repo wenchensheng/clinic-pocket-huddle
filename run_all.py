@@ -14,7 +14,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 
-import db, export, generate, model  # noqa: E402
+import db
+import export
+import generate
+import model
 
 
 def execute_notebook(path: Path) -> None:

@@ -11,6 +11,13 @@ sys.path.insert(0, str(ROOT / "src"))
 def built_pipeline():
     """Build the database, model and app JSON once if they are missing (no notebook)."""
     if not (ROOT / "data" / "processed" / "huddle.db").exists() or not (ROOT / "reports" / "model_metrics.json").exists():
-        import db, export, generate, model
-        generate.main(); db.build(); model.run(); export.main()
+        import db
+        import export
+        import generate
+        import model
+
+        generate.main()
+        db.build()
+        model.run()
+        export.main()
     return ROOT
