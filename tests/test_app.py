@@ -40,7 +40,7 @@ def test_pwa_files_use_relative_paths():
 
 def test_repo_text_stays_generic():
     """Project files (not venvs, caches or generated raw data) never name a real employer, its systems, or unused tools."""
-    banned = re.compile(r"northwell|soarian|sunrise|touchworks|teladoc|power ?bi|\bsas\b|snowflake|azure|\baws\b", re.I)
+    banned = re.compile(r"northwell|soarian|sunrise|touchworks|teladoc|power ?bi|\bsas\b|snowflake|azure|\baws\b", re.IGNORECASE)
     skip = {".venv", "venv", ".git", ".pytest_cache", "__pycache__", "data", "tests"}
     for p in ROOT.rglob("*"):
         rel = p.relative_to(ROOT).parts
